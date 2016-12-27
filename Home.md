@@ -16,5 +16,5 @@ But I've not found any project that fullfill all this requirements:
 ###Todos : 
 
 - [x] Add [Vue-router](https://router.vuejs.org/en/)
-- [ ] Add [VueX](https://github.com/vuejs/vuex)
+- [x] Add [VueX](https://github.com/vuejs/vuex)
 - [ ] Add [VueSync](https://github.com/buhrmi/vue-sync)
